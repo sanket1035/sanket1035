@@ -132,6 +132,18 @@ Building with curiosity, consistency, and purpose.
 
 <br>
 
+## Certifications
+
+<div align="center">
+
+<a href="https://academy.claude.com/verify/2e0544ff19172e13f4c40e2bbe8abbd2"><img src="https://img.shields.io/badge/Claude%20Academy-AI%20Capabilities%20and%20Limitations-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Academy — AI Capabilities and Limitations" /></a>
+
+<sub>Claude Academy completion badge · Dec 2026 · Click to verify</sub>
+
+</div>
+
+<br>
+
 ## Featured Projects
 
 | Project | Description | Stack |
