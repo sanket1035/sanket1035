@@ -142,6 +142,15 @@ Building with curiosity, consistency, and purpose.
 </tr>
 </table>
 
+**Microsoft Learn badges**
+
+<img src="https://img.shields.io/badge/Microsoft%20Learn-Introduction%20to%20Muse-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Introduction to Muse" />
+<img src="https://img.shields.io/badge/Microsoft%20Learn-Automate%20development%20tasks%20by%20using%20GitHub%20Actions-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Automate development tasks by using GitHub Actions" />
+<img src="https://img.shields.io/badge/Microsoft%20Learn-Introduction%20to%20AI%20concepts-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Introduction to AI concepts" />
+<img src="https://img.shields.io/badge/Microsoft%20Learn-Get%20started%20building%20with%20Power%20BI-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Get started building with Power BI" />
+<img src="https://img.shields.io/badge/Microsoft%20Learn-Get%20started%20with%20data%20science%20in%20Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Get started with data science in Microsoft Fabric" />
+<img src="https://img.shields.io/badge/Microsoft%20Learn-Describe%20cloud%20computing-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Describe cloud computing" />
+
 </div>
 
 <br>
