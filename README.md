@@ -144,12 +144,18 @@ Building with curiosity, consistency, and purpose.
 
 **Microsoft Learn badges**
 
-<img src="https://img.shields.io/badge/Microsoft%20Learn-Introduction%20to%20Muse-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Introduction to Muse" />
-<a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/4GAE3MSK?sharingId=7D60748638609DA"><img src="https://img.shields.io/badge/Microsoft%20Learn-Automate%20development%20tasks%20by%20using%20GitHub%20Actions-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Automate development tasks by using GitHub Actions" /></a>
-<a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/3AJFUD6H?sharingId=7D60748638609DA"><img src="https://img.shields.io/badge/Microsoft%20Learn-Introduction%20to%20AI%20concepts-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Introduction to AI concepts" /></a>
-<a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/4GAE3B9K?sharingId=7D60748638609DA"><img src="https://img.shields.io/badge/Microsoft%20Learn-Get%20started%20building%20with%20Power%20BI-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Get started building with Power BI" /></a>
-<a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/PLRQU5M4?sharingId=7D60748638609DA"><img src="https://img.shields.io/badge/Microsoft%20Learn-Get%20started%20with%20data%20science%20in%20Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Get started with data science in Microsoft Fabric" /></a>
-<a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/8ZSYH4NW?sharingId=7D60748638609DA"><img src="https://img.shields.io/badge/Microsoft%20Learn-Describe%20the%20benefits%20of%20using%20cloud%20services-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Describe the benefits of using cloud services" /></a>
+<table>
+<tr>
+<td align="center" width="170"><a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/3AJFUD6H?sharingId=7D60748638609DA"><img src="assets/badges/ms-ai-concepts.svg" width="90" alt="Introduction to AI concepts" /></a><br><sub><b>Introduction to AI concepts</b></sub></td>
+<td align="center" width="170"><a href="https://learn.microsoft.com/en-us/users/sanketchaudhari-7395/achievements/9ar3jwru"><img src="assets/badges/ms-power-bi-path.svg" width="90" alt="Prepare data for analysis with Power BI" /></a><br><sub><b>Prepare data for analysis with Power BI</b></sub></td>
+<td align="center" width="170"><a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/4GAE3MSK?sharingId=7D60748638609DA"><img src="assets/badges/ms-github-actions.svg" width="90" alt="Automate development tasks by using GitHub Actions" /></a><br><sub><b>Automate development tasks by using GitHub Actions</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="170"><a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/PLRQU5M4?sharingId=7D60748638609DA"><img src="assets/badges/ms-fabric-data-science.svg" width="90" alt="Get started with data science in Microsoft Fabric" /></a><br><sub><b>Get started with data science in Microsoft Fabric</b></sub></td>
+<td align="center" width="170"><a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/4GAE3B9K?sharingId=7D60748638609DA"><img src="assets/badges/ms-power-bi.svg" width="90" alt="Get started building with Power BI" /></a><br><sub><b>Get started building with Power BI</b></sub></td>
+<td align="center" width="170"><a href="https://learn.microsoft.com/api/achievements/share/en-us/sanketchaudhari1035/8ZSYH4NW?sharingId=7D60748638609DA"><img src="assets/badges/ms-cloud-benefits.svg" width="90" alt="Describe the benefits of using cloud services" /></a><br><sub><b>Describe the benefits of using cloud services</b></sub></td>
+</tr>
+</table>
 
 </div>
 
